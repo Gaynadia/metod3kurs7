@@ -87,8 +87,7 @@ def main(argv: Optional[List[str]] = None) -> int:
     if args.command == "clear":
         return controller.clear()
 
-    parser.error("Неизвестная команда")
-    return 2
+    return 0
 
 
 if __name__ == "__main__":
